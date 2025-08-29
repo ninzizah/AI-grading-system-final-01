@@ -1,0 +1,180 @@
+MATHEMATICS TEST - STUDENT ANSWER SHEETS
+Teacher Grading Sample
+
+STUDENT 1: JOHN SMITH (ID: STU001)
+=================================
+
+SECTION A: ALGEBRA
+
+1. Solve for x: 2x + 5 = 17
+   STUDENT ANSWER: 
+   2x + 5 = 17
+   2x = 17 - 5
+   2x = 12
+   x = 6
+   [CORRECT - Full marks expected]
+
+2. Simplify: 3(x + 4) - 2(x - 1)
+   STUDENT ANSWER:
+   3x + 12 - 2x + 2
+   x + 14
+   [CORRECT - Full marks expected]
+
+3. If y = 2x + 3, find y when x = 5
+   STUDENT ANSWER:
+   y = 2(5) + 3 = 10 + 3 = 13
+   [CORRECT - Full marks expected]
+
+4. Factorize: x² + 5x + 6
+   STUDENT ANSWER:
+   (x + 2)(x + 3)
+   [CORRECT - Full marks expected]
+
+5. Solve: x² - 7x + 12 = 0
+   STUDENT ANSWER:
+   (x - 3)(x - 4) = 0
+   x = 3 or x = 4
+   [CORRECT - Full marks expected]
+
+SECTION B: GEOMETRY
+
+6. Area of rectangle (8cm × 5cm)
+   STUDENT ANSWER: 8 × 5 = 40 cm²
+   [CORRECT - Full marks expected]
+
+7. Circumference of circle (r = 7cm)
+   STUDENT ANSWER: 2 × 3.14 × 7 = 43.96 cm
+   [CORRECT - Full marks expected]
+
+8. Right triangle with 30° angle
+   STUDENT ANSWER: 90°, 30°, 60°
+   [CORRECT - Full marks expected]
+
+9. Volume of cube (side = 4cm)
+   STUDENT ANSWER: 4³ = 64 cm³
+   [CORRECT - Full marks expected]
+
+10. Sum of interior angles in pentagon
+    STUDENT ANSWER: (5-2) × 180° = 540°
+    [CORRECT - Full marks expected]
+
+Expected Grade: A+ (95-100%)
+
+---
+
+STUDENT 2: MARY JOHNSON (ID: STU002)
+===================================
+
+SECTION A: ALGEBRA
+
+1. Solve for x: 2x + 5 = 17
+   STUDENT ANSWER: 
+   2x = 17 + 5
+   2x = 22
+   x = 11
+   [INCORRECT - Wrong sign, should be 17-5. Partial marks expected]
+
+2. Simplify: 3(x + 4) - 2(x - 1)
+   STUDENT ANSWER:
+   3x + 12 - 2x - 2
+   x + 10
+   [INCORRECT - Sign error in distribution. Partial marks expected]
+
+3. If y = 2x + 3, find y when x = 5
+   STUDENT ANSWER:
+   y = 2 × 5 + 3 = 13
+   [CORRECT - Full marks expected]
+
+4. Factorize: x² + 5x + 6
+   STUDENT ANSWER:
+   Cannot factorize
+   [INCORRECT - Should be (x+2)(x+3). No marks expected]
+
+5. Solve: x² - 7x + 12 = 0
+   STUDENT ANSWER:
+   Using quadratic formula... x = 3, x = 4
+   [CORRECT METHOD - Full marks expected]
+
+SECTION B: GEOMETRY
+
+6. Area of rectangle (8cm × 5cm)
+   STUDENT ANSWER: 8 + 5 = 13 cm
+   [INCORRECT - Used addition instead of multiplication. No marks expected]
+
+7. Circumference of circle (r = 7cm)
+   STUDENT ANSWER: 3.14 × 7 = 21.98 cm
+   [INCORRECT - Missing factor of 2. Partial marks expected]
+
+8. Right triangle with 30° angle
+   STUDENT ANSWER: 90°, 30°, 60°
+   [CORRECT - Full marks expected]
+
+9. Volume of cube (side = 4cm)
+   STUDENT ANSWER: 4 × 4 = 16 cm²
+   [INCORRECT - Wrong formula and units. Partial marks expected]
+
+10. Sum of interior angles in pentagon
+    STUDENT ANSWER: 5 × 180° = 900°
+    [INCORRECT - Wrong formula. Should be (n-2)×180°. No marks expected]
+
+Expected Grade: C (60-65%)
+
+---
+
+STUDENT 3: DAVID BROWN (ID: STU003)
+==================================
+
+SECTION A: ALGEBRA
+
+1. Solve for x: 2x + 5 = 17
+   STUDENT ANSWER: x = 6
+   [CORRECT but no working shown. Partial marks expected]
+
+2. Simplify: 3(x + 4) - 2(x - 1)
+   STUDENT ANSWER: x + 14
+   [CORRECT - Full marks expected]
+
+3. If y = 2x + 3, find y when x = 5
+   STUDENT ANSWER: y = 13
+   [CORRECT - Full marks expected]
+
+4. Factorize: x² + 5x + 6
+   STUDENT ANSWER: (x + 2)(x + 3)
+   [CORRECT - Full marks expected]
+
+5. Solve: x² - 7x + 12 = 0
+   STUDENT ANSWER: x = 3, x = 4
+   [CORRECT but no working. Partial marks expected]
+
+SECTION B: GEOMETRY
+
+6. Area of rectangle (8cm × 5cm)
+   STUDENT ANSWER: 40 cm²
+   [CORRECT - Full marks expected]
+
+7. Circumference of circle (r = 7cm)
+   STUDENT ANSWER: 44 cm (approximately)
+   [CORRECT - Full marks expected]
+
+8. Right triangle with 30° angle
+   STUDENT ANSWER: The other angles are 60° and 90°
+   [CORRECT - Full marks expected]
+
+9. Volume of cube (side = 4cm)
+   STUDENT ANSWER: 64 cm³
+   [CORRECT - Full marks expected]
+
+10. Sum of interior angles in pentagon
+    STUDENT ANSWER: 540°
+    [CORRECT - Full marks expected]
+
+Expected Grade: B+ (80-85%)
+
+---
+End of Sample Answer Sheets
+These samples test the AI's ability to:
+- Identify correct vs incorrect answers
+- Award partial marks for method
+- Recognize different solution approaches
+- Grade based on working shown
+- Assign appropriate overall grades

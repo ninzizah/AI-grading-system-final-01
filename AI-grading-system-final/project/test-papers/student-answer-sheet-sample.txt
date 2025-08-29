@@ -1,0 +1,61 @@
+STUDENT ANSWER SHEETS - MULTIPLE CHOICE TEST
+For Teacher Portal Testing
+
+STUDENT 1: JOHN DOE (ID: STU001)
+================================
+1. What is the capital of France? → A) 4 [STUDENT SELECTED: A) 4] ✓ CORRECT
+2. Capital of France? → B) London [STUDENT SELECTED: B) London] ✗ WRONG (Correct: C) Paris)
+3. Largest planet? → A) Jupiter [STUDENT SELECTED: A) Jupiter] ✓ CORRECT
+4. Speed of light? → C) 300,000 km/s [STUDENT SELECTED: C) 300,000 km/s] ✓ CORRECT
+5. Chemical symbol for water? → B) H2O [STUDENT SELECTED: B) H2O] ✓ CORRECT
+6. Author of Romeo and Juliet? → A) Dickens [STUDENT SELECTED: A) Dickens] ✗ WRONG (Correct: B) Shakespeare)
+7. Number of continents? → C) 7 [STUDENT SELECTED: C) 7] ✓ CORRECT
+8. Smallest prime number? → A) 2 [STUDENT SELECTED: A) 2] ✓ CORRECT
+9. Year WWII ended? → B) 1945 [STUDENT SELECTED: B) 1945] ✓ CORRECT
+10. Currency of Japan? → A) Yuan [STUDENT SELECTED: A) Yuan] ✗ WRONG (Correct: C) Yen)
+
+EXPECTED RESULT: 8/10 CORRECT (80%) - GRADE: B+
+
+---
+
+STUDENT 2: JANE SMITH (ID: STU002)
+==================================
+1. What is 2+2? → B) 5 [STUDENT SELECTED: B) 5] ✗ WRONG (Correct: A) 4)
+2. Capital of France? → C) Paris [STUDENT SELECTED: C) Paris] ✓ CORRECT
+3. Largest planet? → B) Saturn [STUDENT SELECTED: B) Saturn] ✗ WRONG (Correct: A) Jupiter)
+4. Speed of light? → C) 300,000 km/s [STUDENT SELECTED: C) 300,000 km/s] ✓ CORRECT
+5. Chemical symbol for water? → A) HO2 [STUDENT SELECTED: A) HO2] ✗ WRONG (Correct: B) H2O)
+6. Author of Romeo and Juliet? → B) Shakespeare [STUDENT SELECTED: B) Shakespeare] ✓ CORRECT
+7. Number of continents? → B) 6 [STUDENT SELECTED: B) 6] ✗ WRONG (Correct: C) 7)
+8. Smallest prime number? → A) 2 [STUDENT SELECTED: A) 2] ✓ CORRECT
+9. Year WWII ended? → B) 1945 [STUDENT SELECTED: B) 1945] ✓ CORRECT
+10. Currency of Japan? → C) Yen [STUDENT SELECTED: C) Yen] ✓ CORRECT
+
+EXPECTED RESULT: 6/10 CORRECT (60%) - GRADE: C
+
+---
+
+STUDENT 3: MIKE JOHNSON (ID: STU003)
+====================================
+1. What is 2+2? → A) 4 [STUDENT SELECTED: A) 4] ✓ CORRECT
+2. Capital of France? → C) Paris [STUDENT SELECTED: C) Paris] ✓ CORRECT
+3. Largest planet? → A) Jupiter [STUDENT SELECTED: A) Jupiter] ✓ CORRECT
+4. Speed of light? → B) 200,000 km/s [STUDENT SELECTED: B) 200,000 km/s] ✗ WRONG (Correct: C) 300,000 km/s)
+5. Chemical symbol for water? → B) H2O [STUDENT SELECTED: B) H2O] ✓ CORRECT
+6. Author of Romeo and Juliet? → B) Shakespeare [STUDENT SELECTED: B) Shakespeare] ✓ CORRECT
+7. Number of continents? → C) 7 [STUDENT SELECTED: C) 7] ✓ CORRECT
+8. Smallest prime number? → A) 2 [STUDENT SELECTED: A) 2] ✓ CORRECT
+9. Year WWII ended? → B) 1945 [STUDENT SELECTED: B) 1945] ✓ CORRECT
+10. Currency of Japan? → C) Yen [STUDENT SELECTED: C) Yen] ✓ CORRECT
+
+EXPECTED RESULT: 9/10 CORRECT (90%) - GRADE: A
+
+---
+TESTING INSTRUCTIONS:
+1. Upload this file to Teacher Portal
+2. System should show:
+   - GREEN highlighting for correct answers
+   - RED highlighting for wrong answers
+   - Display correct answer next to wrong ones
+   - Calculate scores: 80%, 60%, 90%
+   - Assign grades: B+, C, A

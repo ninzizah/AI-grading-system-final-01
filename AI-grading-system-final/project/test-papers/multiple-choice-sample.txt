@@ -1,0 +1,77 @@
+MULTIPLE CHOICE QUESTIONNAIRE - GENERAL KNOWLEDGE
+Sample Test Paper for AI System
+
+Instructions: Choose the best answer for each question.
+
+1. What is the capital of France?
+   A) London
+   B) Berlin
+   C) Paris
+   D) Madrid
+
+2. Which planet is the largest in our solar system?
+   A) Jupiter
+   B) Saturn
+   C) Earth
+   D) Mars
+
+3. What is 15 + 27?
+   A) 41
+   B) 42
+   C) 43
+   D) 44
+
+4. Who wrote Romeo and Juliet?
+   A) Charles Dickens
+   B) William Shakespeare
+   C) Jane Austen
+   D) Mark Twain
+
+5. What is the chemical symbol for water?
+   A) HO2
+   B) H2O
+   C) H3O
+   D) HO
+
+6. How many continents are there?
+   A) 5
+   B) 6
+   C) 7
+   D) 8
+
+7. What is the smallest prime number?
+   A) 2
+   B) 1
+   C) 3
+   D) 0
+
+8. In which year did World War II end?
+   A) 1944
+   B) 1945
+   C) 1946
+   D) 1947
+
+9. What is the speed of light?
+   A) 200,000 km/s
+   B) 250,000 km/s
+   C) 300,000 km/s
+   D) 350,000 km/s
+
+10. What is the currency of Japan?
+    A) Yuan
+    B) Won
+    C) Yen
+    D) Rupee
+
+---
+ANSWER KEY (For Teacher Testing):
+1. C) Paris
+2. A) Jupiter
+3. B) 42
+4. B) William Shakespeare
+5. B) H2O
+6. C) 7
+7. A) 2
+8. B) 1945
+9. C) 300,000 km/s
+10. C) Yen

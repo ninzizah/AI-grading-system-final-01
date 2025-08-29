@@ -1,0 +1,44 @@
+PHYSICS QUESTIONNAIRE - MECHANICS & WAVES
+Student Test Paper
+
+Instructions: Answer all questions. Show calculations where required.
+
+SECTION A: MECHANICS
+
+1. Define velocity and explain how it differs from speed.
+
+2. A car accelerates from rest to 30 m/s in 10 seconds. Calculate its acceleration.
+
+3. State Newton's First Law of Motion and give one real-life example.
+
+4. Calculate the force required to accelerate a 5kg object at 2 m/s².
+
+5. What is the difference between mass and weight?
+
+6. A ball is thrown upward with initial velocity 20 m/s. How high will it go? (g = 10 m/s²)
+
+SECTION B: ENERGY
+
+7. Define kinetic energy and write its formula.
+
+8. A 2kg object moves at 5 m/s. Calculate its kinetic energy.
+
+9. State the law of conservation of energy.
+
+10. What is potential energy? Give two examples.
+
+SECTION C: WAVES
+
+11. Define frequency and wavelength.
+
+12. If a wave has frequency 50 Hz and wavelength 2m, calculate its speed.
+
+13. Name three properties of sound waves.
+
+14. Explain the difference between transverse and longitudinal waves.
+
+15. What causes an echo?
+
+---
+Total Marks: 100
+Time: 1.5 hours

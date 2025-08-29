@@ -1,0 +1,17 @@
+Q: Who discovered penicillin?
+[A] Louis Pasteur
+[B] Alexander Fleming
+[C] Marie Curie
+
+Q: What is the chemical symbol for gold?
+[A] Go
+[B] Gd
+[C] Au
+[D] Ag
+
+Q: Which planet is closest to the Sun?
+[A] Venus
+[B] Mercury
+[C] Earth
+[D] Mars
+
